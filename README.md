@@ -49,7 +49,16 @@ python3 -m ai_visibility_audit --config config.example.toml --out report.md --dr
 - 逐题明细：每题的回答摘要、提到了谁
 - 缺口清单：品牌**没被提到**的那些问题（只列事实，不给排名承诺）
 
-示例见 `examples/sample-report.md`。
+示例见 `examples/sample-report.md`（dry-run 示例数据，已标注）。
+
+## 真实示例
+
+已跑过一次真实审计（不是 dry-run）：品牌 CMC Research Agent，10 个问题，模型 gemini-3.5-flash-lite，2026-11-28。
+
+- 品牌被提到：**0 / 10 题**
+- 竞品：CoinGecko 2 / 10，Messari 1 / 10，Nansen 1 / 10，Binance AI 0 / 10
+
+完整报告见 [`examples/cmc-research-agent-report.md`](examples/cmc-research-agent-report.md)，JSON 见 [`examples/cmc-research-agent-report.json`](examples/cmc-research-agent-report.json)。
 
 ## 开发
 

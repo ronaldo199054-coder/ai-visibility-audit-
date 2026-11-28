@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 - 2026-11-28
+
+- 首份真实审计报告：CMC Research Agent，10 题，gemini-3.5-flash-lite，品牌 0/10（`examples/cmc-research-agent-report.md` / `.json`）
+- README 增加真实示例一节，链接到上述报告
+
 ## 0.1.1 - 2026-10-24
 
 - LICENSE 版权人改为 ronaldo199054-coder
